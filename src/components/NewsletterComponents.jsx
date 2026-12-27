@@ -34,6 +34,26 @@ export const ImageWithLoading = ({ src, alt, className }) => {
   );
 };
 
+// Turns [label](https://...) and bare https:// addresses into links
+const LINK_PATTERN = /\[([^\]]+)\]\((https?:\/\/[^\s)]+)\)|(https?:\/\/[^\s]*[^\s.,;:!?)'"])/g;
+
+const withLinks = (text = '') => {
+  const parts = [];
+  let last = 0;
+  for (const match of text.matchAll(LINK_PATTERN)) {
+    const [full, label, url, bareUrl] = match;
+    parts.push(text.slice(last, match.index));
+    parts.push(
+      <a key={match.index} href={url || bareUrl} target="_blank" rel="noopener noreferrer" className="text-blue-600 underline">
+        {label || bareUrl}
+      </a>
+    );
+    last = match.index + full.length;
+  }
+  parts.push(text.slice(last));
+  return parts;
+};
+
 export const TimelineItem = ({ entry, onOpenTrip }) => {
   const { ref, inView } = useInView({ threshold: 0.4 });
   const [showFlow, setShowFlow] = useState(false);
@@ -90,7 +110,7 @@ export const TimelineItem = ({ entry, onOpenTrip }) => {
         <h3 className="text-blue-600 font-bold mb-2 tracking-tighter uppercase text-sm">{entry.month}</h3>
         <h2 className="text-4xl font-serif mb-6">{entry.title}</h2>
         <p className="text-stone-600 mb-8 leading-relaxed whitespace-pre-line">
-          {entry.content}
+          {withLinks(entry.content)}
         </p>
         
         {entry.type === 'trip' && (
