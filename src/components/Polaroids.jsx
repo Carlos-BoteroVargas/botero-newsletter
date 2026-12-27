@@ -5,17 +5,23 @@ const Polaroids = () => {
   const photos = [
     {
       id: 1,
-      src: "https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1767200064/PXL_20251231_161519330_nczcca.jpg", // f_auto,q_auto,c_fill,g_center,w_600,h_600/
+      src: "https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1798390355/IMG-20261007-WA0002_hsh7ij.jpg", // f_auto,q_auto,c_fill,g_center,w_600,h_600/
       // v1767123638/Julianna_fvigmz.jpg
       caption: "Our baby girl's 1st year",
       rotation: "-2deg"
     },
     {
       id: 2,
-      src: 'https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1766758726/1766758660141_tk1afq.png',
+      src: 'https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1798390592/PXL_20260628_111108685_f4cfbu.jpg',
       // src: "https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1767297225/MAP_b0wftw.png",
       caption: "Summer: from Nice to Paris",
       rotation: "3deg"
+    },
+    {
+      id: 4,
+      src: "https://res.cloudinary.com/dhuaoanpn/image/upload/f_auto,q_auto,c_fill,g_center,w_600,h_600/v1798390776/gallery-front-By2ku7WY_b1njjx.webp",
+      caption: "Welcome to Glenwood",
+      rotation: "-1deg"
     },
     // {
     //   id: 3,
