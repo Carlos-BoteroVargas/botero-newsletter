@@ -18,7 +18,7 @@ export default function App() {
   const audioRef = useRef(null);
   const isPlayingRef = useRef(isPlaying);
   
-  const DEFAULT_YEAR = '2025';
+  const DEFAULT_YEAR = '2026';
   const [year, setYear] = useState(DEFAULT_YEAR);
   const [timeline, setTimeline] = useState([]);
   const [stops, setStops] = useState([]);
