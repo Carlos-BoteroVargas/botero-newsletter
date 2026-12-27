@@ -208,7 +208,7 @@ export const FRANCE_STOPS = [
     coords: [0.51483, 47.3402], //47.3402, 0.51483
     title: "Château de Villandry",
     imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393674/PXL_20260623_072908892_spd88v.jpg",
-    description: "The Great Castle over the River."
+    description: "A historically preserves French Garden steeped in tradition."
   },
   // {
   //   coords: [1.51691, 47.6158], //47.6158, 1.51691
