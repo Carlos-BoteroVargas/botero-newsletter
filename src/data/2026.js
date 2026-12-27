@@ -1,7 +1,7 @@
 // https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png
 
-export const NEWS_MESSAGE_2026 = `2026 has been a whirlwind of finish lines and first steps for our family of six here in Hubbardston.\n\n
-From the joy of watching our baby girl celebrate her very first birthday to the nonstop energy of Luca and the girls, our home has never felt more alive. \n\n
+export const NEWS_MESSAGE_2026 = `2026 has been a whirlwind of finish lines, first steps, and a big move for our family of six.\n\n
+We now call Glenwood home, a Victorian house in North Brookfield that is new to us and already full of life. From watching our baby girl celebrate her very first birthday to the nonstop energy of Luca and the girls, it has never felt more alive. \n\n
 As we look back on a year defined by adventure and growth, we are so grateful for the friends and family who cheered us on through every mile and milestone. Wishing you a beautiful holiday season and a New Year full of your own big dreams!`
 
 export const TIMELINE_2026 = [
@@ -35,7 +35,7 @@ export const FRANCE_STOPS = [
   {
     coords: [7.21014, 43.66752], // NICE: Lng, Lat
     title: "Nice Airport (Arrival)",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/v1766758745/1766706743059_qhcxya.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393685/PXL_20260617_060737072_udnvmd.jpg",
     description: "The 15-year milestone journey begins!",
     icon: 'start'
   },
@@ -64,10 +64,10 @@ export const FRANCE_STOPS = [
   //   description: "Hidden in tthe mountains"
   // },
   {
-    coords: [6.17458, 43.73427],
-    title: "Bauduen (Overnight)",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png",
-    description: "Our first overnight base by the Sainte-Croix Lake."
+    coords: [6.22148, 43.84568],
+    title: "Moustiers-Sainte-Marie",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393685/PXL_20260617_083127379_qwuz4m.jpg",
+    description: "A village tucked into the cliffs of Provence."
   },
   // {
   //   coords: [5.93158, 43.81263],
@@ -102,8 +102,14 @@ export const FRANCE_STOPS = [
   {
     coords: [5.0515, 43.9194],
     title: "L'Isle-sur-la-Sorgue (Overnight)",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863514/1766862338080_pdsang.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393682/PXL_20260618_165339372_rkysda.jpg",
     description: "The 'Venice of Provence' known for its canals."
+  },
+  {
+    coords: [5.18674, 43.92798],
+    title: "Abbaye de Sénanque",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393683/PXL_20260618_134706177_ixehp8.jpg",
+    description: "Cistercian abbey, 12th C. Famous for lavender fields."
   },
   // {
   //   coords: [4.8075, 43.9507],
@@ -114,7 +120,7 @@ export const FRANCE_STOPS = [
   {
     coords: [4.5350, 43.9476],
     title: "Pont du Gard",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863400/1766860314372_szrjbz.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393681/PXL_20260619_062031404_m86do2.jpg",
     description: "The massive Roman aqueduct crossing the Gardon, made 2000 years ago.",
     icon: "aqueduct"
   },
@@ -127,7 +133,7 @@ export const FRANCE_STOPS = [
   {
     coords: [2.3631, 43.20705], //43.20705, 2.3631
     title: "Château Comtal, Carcassonne",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863550/1766860812561_ficy4z.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393679/PXL_20260619_155254477_boomsy.jpg",
     description: "The legendary fortified citadel.",
     icon: "castle"
   },
@@ -146,7 +152,7 @@ export const FRANCE_STOPS = [
   {
     coords: [1.9536, 44.0639],
     title: "Cordes-sur-Ciel",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863550/1766860812561_ficy4z.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393679/PXL_20260620_172423680_psput1.jpg",
     description: "The village that sits 'above the clouds'."
   },
   // {
@@ -164,7 +170,7 @@ export const FRANCE_STOPS = [
   {
     coords: [1.62725, 44.80694],
     title: "Rocamadour",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393677/PXL_20260622_055203155_xbl4d6.jpg",
     description: "The cliffside sanctuary and pilgrimage site."
   },
   // {
@@ -176,7 +182,7 @@ export const FRANCE_STOPS = [
   {
     coords: [1.2611, 45.83361], //45.83361, 1.2611
     title: "Limoges",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863546/1766862472437_r6mbtl.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393676/PXL_20260622_094045578_ap3yck.jpg",
     description: "The pottery capital",
     icon: "pottery"
   },
@@ -189,19 +195,19 @@ export const FRANCE_STOPS = [
   {
     coords: [1.0703, 47.32486], //47.32486, 1.0703
     title: "Château de Chenonceau",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863546/1766862472437_r6mbtl.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393674/PXL_20260623_093353083_mewh1x.jpg",
     description: "The Great Castle over the River."
   },
   {
     coords: [1.14294, 47.50867], //47.50867, 1.14294
     title: "Les Hauts de Loire",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863508/1766862687208_t8adfv.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393672/PXL_20260624_170638954_zdr5ak.jpg",
     description: "The official 15th Anniversary Dinner, in an ancient Hunting Lodge, 2 Michelin Stars."
   },
   {
     coords: [0.51483, 47.3402], //47.3402, 0.51483
     title: "Château de Villandry",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863508/1766862687208_t8adfv.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393674/PXL_20260623_072908892_spd88v.jpg",
     description: "The Great Castle over the River."
   },
   // {
@@ -217,28 +223,16 @@ export const FRANCE_STOPS = [
   //   description: "The Great Castle over the River."
   // },
   {
-    coords: [-0.55182, 47.47116], //47.47116, -0.55182
-    title: "Angers",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png",
-    description: "The ancient gate to Normandy. 2"
-  },
-  {
-    coords: [-2.02359, 48.65096], // 48.65096, -2.02359
-    title: "Saint-Malo (Intra-Muros)",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863481/1766862822595_shjyzf.png",
-    description: "Old city walls, ou Westen-most point in the trip."
-  },
-  {
     coords: [-1.51145, 48.63606], // MONT SAINT-MICHEL: Lng is Negative (West) || 48.61778, -1.51033
     title: "Mont Saint-Michel",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863481/1766862822595_shjyzf.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393668/PXL_20260626_051218864_jy2rc8.jpg",
     description: "Magical morning tour of the island abbey.",
     icon: "abbey"
   },
   {
     coords: [-1.20906, 48.35463], //48.35463, -1.20906
     title: "Château de Fougères",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393669/PXL_20260625_073309771_lonsvn.jpg",
     description: "Largest and Oldest Medieval Castle in France."
   },
   // {
@@ -250,13 +244,25 @@ export const FRANCE_STOPS = [
   {
     coords: [2.1204, 48.8049],
     title: "Château de Versailles",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863565/1766863130699_epjbpq.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393664/PXL_20260628_073232599_orepio.jpg",
     description: "The Hall of Mirrors and royal grandeur."
+  },
+  {
+    coords: [2.3499, 48.8530],
+    title: "Notre-Dame de Paris",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393663/PXL_20260630_061718887_raqe0a.jpg",
+    description: "The historic heart of Paris on the Île de la Cité."
+  },
+  {
+    coords: [2.3431, 48.8867],
+    title: "Sacré-Cœur Basilica",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393665/PXL_20260627_060110579_x7i9a5.jpg",
+    description: "Sweeping views over the entire city."
   },
   {
     coords: [2.2945, 48.8584],
     title: "Tour Eiffel",
-    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1766863557/1766862971817_zzqgj3.png",
+    imageId: "https://res.cloudinary.com/dhuaoanpn/image/upload/w_400,c_fill/v1798393667/PXL_20260626_190459457_r7hg26.jpg",
     description: "The Iron Lady: first greeting of the trip.",
     icon: "eiffel"
   },
