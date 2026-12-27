@@ -1,7 +1,7 @@
 // https://res.cloudinary.com/dhuaoanpn/image/upload/v1766691914/paris_qggkfe.png
 
-export const NEWS_MESSAGE_2026 = `2026 has been a whirlwind of finish lines and first steps for our family of six here in Hubbardston.\n\n
-From the joy of watching our baby girl celebrate her very first birthday to the nonstop energy of Luca and the girls, our home has never felt more alive. \n\n
+export const NEWS_MESSAGE_2026 = `2026 has been a whirlwind of finish lines, first steps, and a big move for our family of six.\n\n
+We now call Glenwood home, a Victorian house in North Brookfield that is new to us and already full of life. From watching our baby girl celebrate her very first birthday to the nonstop energy of Luca and the girls, it has never felt more alive. \n\n
 As we look back on a year defined by adventure and growth, we are so grateful for the friends and family who cheered us on through every mile and milestone. Wishing you a beautiful holiday season and a New Year full of your own big dreams!`
 
 export const TIMELINE_2026 = [
